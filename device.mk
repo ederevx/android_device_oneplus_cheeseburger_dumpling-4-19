@@ -31,6 +31,10 @@ PRODUCT_PACKAGES += \
 	fastbootd
 endif
 
+# Verified Boot 1.0
+PRODUCT_SUPPORTS_BOOT_SIGNER := true
+PRODUCT_VERITY_SIGNING_KEY := build/make/target/product/security/verity
+
 # qcom standard decryption
 PRODUCT_PACKAGES += \
 	qcom_decrypt \
